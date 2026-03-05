@@ -1,59 +1,40 @@
-# InvoiceApp
+# Angular Responsive Invoice Template
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.2.1.
+This project is a responsive invoice view built using Angular.
 
-## Development server
+## Features
 
-To start a local development server, run:
+- Responsive layout using Flexbox
+- Clean and professional invoice UI
+- Dynamic invoice data rendering
+- Export invoice as PDF using jsPDF + html2canvas
+- Mobile friendly layout using media queries
+
+## Tech Stack
+
+- Angular
+- TypeScript
+- HTML5
+- CSS3
+- jsPDF
+- html2canvas
+
+## How to Run
 
 ```bash
+npm install
 ng serve
 ```
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+Open:
 
-## Code scaffolding
-
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
-
-```bash
-ng generate component component-name
+```
+http://localhost:4200
 ```
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+## Screenshots<img width="1920" height="1016" alt="Screenshot (759)" src="https://github.com/user-attachments/assets/227bc1d4-1e39-4b59-ae0c-69d50144f93c" />
+<img width="1310" height="967" alt="Screenshot (758)" src="https://github.com/user-attachments/assets/c3320c0b-f5fd-4eca-87d3-71ff7adaf122" />
+<img width="1920" height="960" alt="Screenshot (757)" src="https://github.com/user-attachments/assets/6ee20749-ecb1-4da5-9b56-2a7dbd7c7f61" />
 
-```bash
-ng generate --help
-```
 
-## Building
 
-To build the project run:
-
-```bash
-ng build
-```
-
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
