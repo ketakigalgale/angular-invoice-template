@@ -1,0 +1,208 @@
+.page {
+  background: #f4f6f9;
+  padding: 30px 20px;
+  font-family: Arial, Helvetica, sans-serif;
+
+  display: flex;
+  justify-content: center;
+}
+
+/* Invoice Card */
+
+.invoice-container {
+  width: 100%;
+  max-width: 900px;
+
+  background: white;
+  padding: 28px;
+
+  border-radius: 10px;
+  border: 1px solid #e5e7eb;
+
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+
+  box-shadow: 0 6px 18px rgba(0,0,0,0.05);
+}
+
+/* Header */
+
+.invoice-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.invoice-title h1 {
+  margin-bottom: 10px;
+}
+
+.invoice-title p {
+  margin: 4px 0;
+}
+
+.company-info {
+  text-align: right;
+}
+
+.company-info p {
+  margin: 4px 0;
+}
+
+/* Billing */
+
+.billing-section {
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+  margin-top: 10px;
+}
+
+.bill-to h3,
+.payment-info h3 {
+  margin-bottom: 8px;
+}
+
+.bill-to p,
+.payment-info p {
+  margin: 3px 0;
+}
+
+/* Table */
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+thead {
+  background: #2563eb;
+  color: white;
+}
+
+th {
+  padding: 12px;
+  font-weight: 600;
+  text-align: left;
+}
+
+td {
+  padding: 12px;
+  border-bottom: 1px solid #f1f1f1;
+}
+
+tbody tr:hover {
+  background: #f9fafb;
+}
+
+/* Summary */
+
+.summary {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.summary-box {
+  width: 260px;
+
+  background: #f9fafc;
+  padding: 16px;
+  border-radius: 8px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.summary-box p,
+.summary-box h2 {
+  display: flex;
+  justify-content: space-between;
+}
+
+.summary-box h2 {
+  border-top: 1px solid #ddd;
+  padding-top: 8px;
+  margin-top: 5px;
+}
+
+/* Button */
+
+.actions {
+  margin-top: 15px;
+  display: flex;
+  justify-content: center;
+}
+
+.download-btn {
+  margin-top: 10px;
+
+  padding: 8px 16px;
+  font-size: 14px;
+
+  background: #2563eb;
+  color: white;
+
+  border: none;
+  border-radius: 6px;
+
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.download-btn:hover {
+  background: #1d4ed8;
+}
+/* Responsive */
+
+@media (max-width: 768px) {
+
+  .invoice-header {
+    flex-direction: column;
+    gap: 18px;
+  }
+
+  .company-info {
+    text-align: left;
+  }
+
+  .billing-section {
+    flex-direction: column;
+    gap: 18px;
+  }
+
+}
+
+@media (max-width: 480px) {
+
+  .page {
+    padding: 20px 10px;
+  }
+
+  table {
+    font-size: 13px;
+  }
+
+  button {
+    width: 100%;
+  }
+
+}
+@media (max-width: 768px) {
+
+  .invoice-header {
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .company-info {
+    text-align: left;
+  }
+
+  .download-btn {
+    align-self: flex-start;
+  }
+
+}
